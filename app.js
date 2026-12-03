@@ -32,7 +32,7 @@ import {
   createFacets,
   applyFilters,
   facetOptions,
-} from "./logic.mjs?v=415c3ad3";
+} from "./logic.mjs?v=8e2190ee";
 
 const BG = "#101112";
 const PAGE_SIZE = 24;

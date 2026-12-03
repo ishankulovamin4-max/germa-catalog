@@ -762,7 +762,7 @@ export function parseCartParam(param) {
 // Отметки для бота (решение владельца 13.11): открыл мини-приложение, сколько смотрел,
 // какие товары — строка в карточке клиента и пункт в сводке дня. Адрес — https-прокси
 // на сервере бота (путь /miniapp/events); пустая строка — отметки не шлются.
-export const EVENTS_URL = "";
+export const EVENTS_URL = "https://germa.srv2045356.hstgr.cloud/miniapp/events";
 
 const TRACK_CODE = /^[A-Z]+-[0-9]+$/;
 const TRACK_MAX_ITEMS = 100;
