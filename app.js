@@ -35,7 +35,7 @@ import {
 } from "./logic.mjs?v=8e2190ee";
 
 // Версия каталога и фильтров. Ставит deploy.mjs при выкладке, пустая — локальный запуск.
-const DATA_VERSION = "185faf1b9453";
+const DATA_VERSION = "5db068653710";
 const BG = "#101112";
 const PAGE_SIZE = 24;
 const THUMB_CONCURRENCY = 8;
